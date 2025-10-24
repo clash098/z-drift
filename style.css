@@ -70,6 +70,19 @@ nav {
 h1 {
      text-align: center;
      margin-bottom: 20px;
+     color: #ffffff;
+}
+h1 .typewriter-container {
+     display: inline-block;
+     position: relative;
+}
+h1 .typewriter-text {
+     color: #ffffff;
+}
+h1 .typewriter-text.strikethrough {
+     text-decoration: line-through;
+     text-decoration-color: #74b9ff;
+     text-decoration-thickness: 5px;
 }
 ul {
      padding-left: 20px;
